@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <rect x="5" y="10" width="40" height="40" rx="10" fill="#E31B23" transform="rotate(-8 25 30)"/>
+  <text x="13" y="38" font-family="'Segoe UI Emoji', sans-serif" font-size="24" fill="#ffffff">🍔</text>
+  <text x="55" y="42" font-family="'Barlow Condensed', sans-serif" font-weight="900" font-size="36" fill="#161921">BAR<tspan fill="#E31B23">AB</tspan></text>
+</svg>
